@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neon Orb — 3D Arcade</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><div class="brand"><span class="brand-icon">◈</span> ORBIT <b>RUSH</b></div><div class="badge">ARCADE · 01</div></header>
+    <section class="intro"><div><p class="eyebrow">A MINI 3D ARCADE CHALLENGE</p><h1>Catch the <span>orbs.</span></h1><p class="sub">Click glowing targets before they vanish. Each hit speeds up the arena.</p></div><div class="best-box"><span>BEST SCORE</span><strong id="best">0</strong></div></section>
+    <section class="game-layout">
+      <div class="arena-column">
+        <div class="stats"><div><span>SCORE</span><strong id="score">000</strong></div><div><span>TIME</span><strong id="time">30.0</strong></div><div><span>STREAK</span><strong id="streak">×0</strong></div><div class="level"><span>LEVEL</span><strong id="level">01</strong></div></div>
+        <div id="arena" class="arena" aria-label="3D orb game area">
+          <div class="arena-grid"></div><div class="horizon"></div>
+          <div class="orb-wrap" id="orbWrap" hidden><button id="orb" class="orb" aria-label="Catch the orb"><span class="orb-core"></span><span class="orb-ring"></span></button></div>
+          <div class="message" id="message"><span class="message-icon">◈</span><strong>READY?</strong><span>Press launch to enter the arena</span></div>
+          <div class="arena-corner corner-tl"></div><div class="arena-corner corner-br"></div>
+        </div>
+        <div class="arena-footer"><span><i class="live-dot"></i> <span id="gameState">SYSTEM STANDBY</span></span><span>POINT &amp; CLICK · 30 SECONDS</span></div>
+      </div>
+      <aside class="side-panel">
+        <div class="panel-heading"><span>MISSION CONTROL</span><span class="signal">● ONLINE</span></div>
+        <div class="mission"><div class="mission-number">01</div><div><h2>Orb collection</h2><p>Hit the orb to score. Miss it and your streak resets. Keep your streak alive for bonus points.</p></div></div>
+        <div class="divider"></div>
+        <div class="how-title">RUN DATA</div><div class="data-line"><span>Orb speed</span><strong id="speedLabel">LOW</strong></div><div class="data-line"><span>Hit multiplier</span><strong id="multiplier">×1.0</strong></div><div class="data-line"><span>Time limit</span><strong>00:30</strong></div>
+        <button id="start" class="launch"><span>▶</span> LAUNCH GAME</button>
+        <div class="controls-note">Mouse or touch supported <span>·</span> Sound-free play</div>
+      </aside>
+    </section>
+    <footer>ORBIT RUSH <span>·</span> TRAIN YOUR REFLEXES</footer>
+  </main>
+</body>
+</html>
